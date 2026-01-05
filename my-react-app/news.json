@@ -1,0 +1,94 @@
+{
+  "articles": [
+    {
+      "title": "Tracking data shows oil tanker seized by US",
+      "description": "Latest updates from BBC experts in verification.",
+      "url": "https://www.bbc.com/news/live/cjrjjd4gz9et",
+      "urlToImage": "https://picsum.photos/id/1015/600/400"
+    },
+    {
+      "title": "Trump touts his peace deals",
+      "description": "President Trump raced to secure peace deals.",
+      "url": "https://www.npr.org/2025/12/12/nx-s1-5638509",
+      "urlToImage": "https://picsum.photos/id/1016/600/400"
+    },
+    {
+      "title": "Second earthquake hits Japan",
+      "description": "A second earthquake struck the region.",
+      "url": "https://www.livescience.com",
+      "urlToImage": "https://picsum.photos/id/1020/600/400"
+    },
+    {
+      "title": "Best films of 2025 revealed",
+      "description": "Critics announce this year's best films.",
+      "url": "https://www.hollywoodreporter.com",
+      "urlToImage": "https://picsum.photos/id/1025/600/400"
+    },
+    {
+      "title": "Hostile takeover explained",
+      "description": "What is a hostile takeover and how it works.",
+      "url": "https://abcnews.go.com",
+      "urlToImage": "https://picsum.photos/id/1035/600/400"
+    },
+    {
+      "title": "US military legal concerns rise",
+      "description": "Drone operators seek legal advice.",
+      "url": "https://www.npr.org",
+      "urlToImage": "https://picsum.photos/id/1040/600/400"
+    },
+    {
+      "title": "Skydiver survives 15,000 ft mishap",
+      "description": "Parachute entangled with aircraft tail.",
+      "url": "https://apnews.com",
+      "urlToImage": "https://picsum.photos/id/1044/600/400"
+    },
+    {
+      "title": "Grand jury refuses indictment",
+      "description": "Another attempt fails in court.",
+      "url": "https://www.axios.com",
+      "urlToImage": "https://picsum.photos/id/1050/600/400"
+    },
+    {
+      "title": "Falcons defeat Buccaneers in thriller",
+      "description": "Kyle Pitts shines in career performance.",
+      "url": "https://www.bbc.com/sport",
+      "urlToImage": "https://picsum.photos/id/1060/600/400"
+    },
+    {
+      "title": "Taylor Swift docuseries premieres",
+      "description": "New Disney+ documentary released.",
+      "url": "https://apnews.com",
+      "urlToImage": "https://picsum.photos/id/1070/600/400"
+    },
+    {
+      "title": "DHS Secretary questioned",
+      "description": "Heated debate over deportation actions.",
+      "url": "https://abcnews.go.com",
+      "urlToImage": "httpsum.photos/id/1080/600/400"
+    },
+    {
+      "title": "Japan tsunami advisory lifted",
+      "description": "Tsunami warning removed after quake.",
+      "url": "https://www.aljazeera.com",
+      "urlToImage": "https://picsum.photos/id/1084/600/400"
+    },
+    {
+      "title": "Broadcom reports AI revenue surge",
+      "description": "Record-breaking quarterly performance.",
+      "url": "https://finance.yahoo.com",
+      "urlToImage": "https://picsum.photos/id/1089/600/400"
+    },
+    {
+      "title": "Game Awards 2025 winners list",
+      "description": "Xbox & Bethesda reveal major titles.",
+      "url": "https://news.xbox.com",
+      "urlToImage": "https://picsum.photos/id/1095/600/400"
+    },
+    {
+      "title": "Meteor shower peaks this weekend",
+      "description": "Sky watchers prepare for amazing show.",
+      "url": "https://www.sciencealert.com",
+      "urlToImage": "https://picsum.photos/id/1105/600/400"
+    }
+  ]
+}
